@@ -1,0 +1,18 @@
+TAP version 13
+# (node:759) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: API validates saves, isolates tokens and rejects stale revisions
+ok 1 - API validates saves, isolates tokens and rejects stale revisions
+  ---
+  duration_ms: 50.566559
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 145.413176
